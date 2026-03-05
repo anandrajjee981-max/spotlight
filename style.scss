@@ -1,0 +1,31 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,body{
+  width: 100%;
+  height: 100%;
+}
+:root{
+  --x :400px;
+  --y :400px;
+}
+body{
+  position: relative;
+background-image: url(https://images.lifestyleasia.com/wp-content/uploads/sites/7/2023/10/18220511/thalapathy-vijay-1600x900.jpg);
+background-size: cover;
+main{
+position: absolute;
+   width: 100%;
+  height: 100%;
+ // background: radial-gradient(
+   // 150px at var(--x) var(--y),
+   // rgba(255,255,255,0),
+  //  rgba(0, 0, 0, 0.241),
+     // rgba(17, 9, 9, 0.834) );
+     background: radial-gradient(100px at var(--x) var(--y), rgba(255, 255, 255, 0) , rgb(0, 0, 0));
+}
+
+}
+
